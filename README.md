@@ -1,7 +1,11 @@
 # Kirara_Media
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.5.0-blue" alt="Version">
+  <img src="app/src/main/res/drawable-nodpi/media_logo.png" width="96" alt="Kirara Media">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.6.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20%7C%20iOS%2016%2B-3DDC84" alt="Platform">
   <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF" alt="Kotlin Multiplatform">
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey" alt="License">
@@ -67,7 +71,7 @@ Android 与 iOS 共用同一套业务代码，界面按平台各自呈现原生�
 3. 启动后登录 Kirara_Server 通行证，再按下方「快速开始」链接令牌。
 4. 之后在「设置 → 软件更新」里检查新版本，应用内下载、校验并覆盖安装。
 
-> 自 0.9.3-beta 起统一使用正式签名，新版本可直接覆盖安装，登录状态、令牌与设置都会保留；只有签名不一致的旧调试包需要先卸载。新版本首次启动会清理之前下载的安装包。
+> 安装包签名分两段：**1.3.2（2026-11-07）重建过 keystore**，所以从 **1.3.1 及更早** 升级要先卸载旧包（否则报 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`）；**1.3.2 及以后** 同一把密钥，可直接覆盖安装，登录状态、令牌与设置保留。新版本首次启动会清理之前下载的安装包。口径详见 [02.4 签名与密钥](app/docs/技术栈文档/02-工程与构建.md#signing)。
 
 ### iOS（不上架 App Store）
 
@@ -142,8 +146,8 @@ Android 与 iOS 共用同一套业务代码，界面按平台各自呈现原生�
 ## 相关文档
 
 - [iOS 安装与出包](iosApp/README.md)
-- [安卓版技术栈文档](app/docs/Kirara%20Media%20安卓版技术栈文档.md)
-- [iOS 迁移路线与已知边界](app/docs/Kirara%20Media%20iOS%20迁移路线.md)
+- [技术栈文库（Android + iOS 共享层，按模块分篇）](app/docs/技术栈文档/README.md)
+- [iOS 端与已知边界](app/docs/技术栈文档/11-iOS端与共享层.md)
 - 桌面端：[Kirara_Server_Studio](https://gitee.com/kiraramoe/kirara_server_studio)
 
 ## 许可证
