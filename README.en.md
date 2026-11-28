@@ -1,7 +1,11 @@
 # Kirara_Media
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.5.0-blue" alt="Version">
+  <img src="media_logo.png" width="96" alt="Kirara Media">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.6.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20%7C%20iOS%2016%2B-3DDC84" alt="Platform">
   <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF" alt="Kotlin Multiplatform">
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey" alt="License">
@@ -67,7 +71,7 @@ Android and iOS share the same business logic; each platform renders it with its
 3. Sign in with your Kirara_Server passport, then link a token as described under Quick start.
 4. Later, check **Settings → Software update**; the app downloads and verifies the package and hands it to the system installer.
 
-> Since 0.9.3-beta all release builds share one signing key, so a new version installs over the old one and keeps your session, tokens and settings. Uninstall first only if the phone carries a debug build signed with a different key. The app also cleans up previously downloaded installers on first launch.
+> Signing changed once: the keystore was **rebuilt in 1.3.2 (2026-11-07)**, so upgrading from **1.3.1 or earlier** requires uninstalling the old app first (`INSTALL_FAILED_UPDATE_INCOMPATIBLE`). From **1.3.2 on** every build shares the new key and installs over the old one, keeping your session, tokens and settings. The app also cleans up previously downloaded installers on first launch.
 
 ### iOS (not distributed via the App Store)
 
@@ -142,8 +146,8 @@ Everything stays inside the app, with tokens encrypted, and other apps and file 
 ## Documentation
 
 - [iOS build and install](iosApp/README.md)
-- [Android technical documentation (Chinese)](app/docs/Kirara%20Media%20安卓版技术栈文档.md)
-- [iOS migration notes and known limits (Chinese)](app/docs/Kirara%20Media%20iOS%20迁移路线.md)
+- [Technical documentation library (Chinese, one file per module)](app/docs/技术栈文档/README.md)
+- [iOS shell and known limits (Chinese)](app/docs/技术栈文档/11-iOS端与共享层.md)
 - Desktop counterpart: [Kirara_Server_Studio](https://gitee.com/kiraramoe/kirara_server_studio)
 
 ## License
