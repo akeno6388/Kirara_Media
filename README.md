@@ -1,7 +1,7 @@
 # Kirara_Media
 
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/media_logo.png" width="96" alt="Kirara Media">
+  <img src="media_logo.png" width="96" alt="Kirara Media">
 </p>
 
 <p align="center">
