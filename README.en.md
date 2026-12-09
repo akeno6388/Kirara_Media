@@ -1,11 +1,11 @@
 # Kirara_Media
 
 <p align="center">
-  <img src="media_logo.png" width="96" alt="Kirara Media">
+  <img src="app/src/main/res/drawable-nodpi/media_logo.png" width="96" alt="Kirara Media">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.6.0-blue" alt="Version">
+  <img src="https://img.shields.io/badge/Version-1.7.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20%7C%20iOS%2016%2B-3DDC84" alt="Platform">
   <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF" alt="Kotlin Multiplatform">
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey" alt="License">
